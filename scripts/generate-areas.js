@@ -74,12 +74,12 @@ function header() {
   return `<header>
   <div class="wrap nav">
     <a class="logo" href="/"><span class="logo-mark">한</span>한글완전정복</a>
-    <a class="nav-cta" href="tel:010-3951-0535">무료 진단 신청<span class="nav-cta-num">010-3951-0535</span></a>
+    <a class="nav-cta" href="/#apply">무료 진단 신청</a>
   </div>
 </header>
 <div class="mobile-cta-bar">
-  <a class="mobile-cta-call" href="tel:010-3951-0535">☎ 전화</a>
-  <a class="mobile-cta-kakao" href="https://open.kakao.com/o/sOXeVnpi" target="_blank" rel="noopener">💬 카톡</a>
+  <a class="mobile-cta-call" href="https://open.kakao.com/o/svHm7W8b" data-chat>🎧 채팅</a>
+  <a class="mobile-cta-kakao" href="https://open.kakao.com/o/svHm7W8b" target="_blank" rel="noopener">💬 카톡</a>
   <a class="mobile-cta-apply" href="/#apply">진단 신청</a>
 </div>`;
 }
@@ -190,7 +190,7 @@ ${districtLinks ? `<section>
     <p>상담과 학습 진단은 무료이며, 등록을 강요하지 않습니다.</p>
     <div class="hero-actions" style="justify-content:center;">
       <a class="btn-primary" href="/#apply">무료 학습 진단 신청</a>
-      <a class="btn-ghost" href="tel:010-3951-0535">☎ 전화 상담</a>
+      <a class="btn-ghost" href="https://open.kakao.com/o/svHm7W8b" data-chat>🎧 채팅 상담</a>
     </div>
     <p style="margin-top:16px; font-size:13px;">${esc(region.name)}의 다른 과정: ${otherTrack}</p>
     <p style="margin-top:8px;"><a href="/areas/" style="color:var(--leaf-dark); font-weight:700;">전국 지역별 과외 전체 보기 →</a></p>
@@ -250,7 +250,7 @@ ${faqMini()}
     <p>상담과 학습 진단은 무료이며, 등록을 강요하지 않습니다.</p>
     <div class="hero-actions" style="justify-content:center;">
       <a class="btn-primary" href="/#apply">무료 학습 진단 신청</a>
-      <a class="btn-ghost" href="tel:010-3951-0535">☎ 전화 상담</a>
+      <a class="btn-ghost" href="https://open.kakao.com/o/svHm7W8b" data-chat>🎧 채팅 상담</a>
     </div>
     <p style="margin-top:8px;"><a href="${parentUrl}" style="color:var(--leaf-dark); font-weight:700;">${esc(region.name)} 전체 보기 →</a> · <a href="/areas/" style="color:var(--leaf-dark); font-weight:700;">전국 지역별 과외 전체 보기 →</a></p>
   </div>
