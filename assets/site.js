@@ -51,9 +51,9 @@ function submitApplyForm(){
     '희망 과목: ' + subject + '\n' +
     '남기신 말씀: ' + (message || '(없음)');
 
-  fetch('https://script.google.com/macros/s/AKfycbwOqTTLkqZ_frFyT6N0QcjYZT3jsG0puhq9wRmrQSPxhFgn0fXET3AoGVj4PiHMNHcg/exec', {
-    method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' },
-    body: JSON.stringify({ site: '한글완전정복', name: name, phone: phone, grade: age, subject: subject, message: message || '(없음)' })
+  fetch('https://script.google.com/macros/s/AKfycbznAb0ZOODlNp-ckR5fvkqtVQijwuJ9Gl0G4KxDrfp-K7zM4fcfMMp5qDhAbwNkvYQG/exec', {
+    method: 'POST', mode: 'no-cors',
+    body: (function(o){var p=new URLSearchParams();p.set('sheet','인수사이트');p.set('사이트','한글완전정복');p.set('_form','상담신청');p.set('이름',o.name||'');p.set('연락처',o.phone||'');p.set('대상',o.grade||'');p.set('과목',o.subject||'');p.set('내용',o.message||'');p.set('신청페이지',location.href);return p;})({ site: '한글완전정복', name: name, phone: phone, grade: age, subject: subject, message: message || '(없음)' })
   }).catch(function(err){ console.error('구글시트 전송 실패:', err); });
 
   if(navigator.clipboard && navigator.clipboard.writeText){
@@ -134,9 +134,9 @@ function submitHelpForm(){
   }
   const messageVal = message && message.value.trim() ? message.value.trim() : '(없음)';
 
-  fetch('https://script.google.com/macros/s/AKfycbwOqTTLkqZ_frFyT6N0QcjYZT3jsG0puhq9wRmrQSPxhFgn0fXET3AoGVj4PiHMNHcg/exec', {
-    method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' },
-    body: JSON.stringify({ site: '한글완전정복', name: name.value.trim(), phone: phone.value.trim(), grade: helpSelectedGrade, subject: helpSelectedSubject, message: messageVal })
+  fetch('https://script.google.com/macros/s/AKfycbznAb0ZOODlNp-ckR5fvkqtVQijwuJ9Gl0G4KxDrfp-K7zM4fcfMMp5qDhAbwNkvYQG/exec', {
+    method: 'POST', mode: 'no-cors',
+    body: (function(o){var p=new URLSearchParams();p.set('sheet','인수사이트');p.set('사이트','한글완전정복');p.set('_form','상담신청');p.set('이름',o.name||'');p.set('연락처',o.phone||'');p.set('대상',o.grade||'');p.set('과목',o.subject||'');p.set('내용',o.message||'');p.set('신청페이지',location.href);return p;})({ site: '한글완전정복', name: name.value.trim(), phone: phone.value.trim(), grade: helpSelectedGrade, subject: helpSelectedSubject, message: messageVal })
   }).catch(function(err){ console.error('구글시트 전송 실패:', err); });
 
   const step2 = document.getElementById('helpStep2');
@@ -144,3 +144,6 @@ function submitHelpForm(){
   if(step2) step2.style.display = 'none';
   if(step3) step3.style.display = '';
 }
+
+// 방문알림(텔레그램) — 방문·전화버튼·폼 신호를 우리 방문알림 방으로. 스크립트 본문은 Worker 가 내려줌. 설명: 사이트관리/도구/방문알림/README.md
+(function(){try{if(navigator.webdriver)return;var s=document.createElement('script');s.async=true;s.src='https://visit-alim.nado-sites.workers.dev/v.js';document.head.appendChild(s);}catch(e){}})();
