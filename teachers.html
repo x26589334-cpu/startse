@@ -37,6 +37,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css?v=20261217f">
 <link rel="stylesheet" href="/assets/fix.css?v=20261217f">
+<style id="tc-style">.tc-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin-bottom:10px}.tc-lab{font-size:12.5px;font-weight:700;color:var(--leaf-dark);margin-right:4px}.tc-f{font:inherit;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;background:var(--paper);color:var(--navy);border:1px solid var(--line);cursor:pointer}.tc-f.on,.tc-f:hover{background:var(--navy);color:#fff;border-color:var(--navy)}.tc-count{text-align:center;color:var(--slate);font-size:13.5px;margin:14px 0 22px}.tc-card{display:flex;flex-direction:column;gap:12px;text-decoration:none;color:inherit;transition:border-color .15s ease,transform .15s ease}.tc-card:hover{border-color:var(--leaf-dark);transform:translateY(-2px)}.tc-top{display:flex;gap:12px;align-items:center}.tc-badge{flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:var(--leaf-light);color:var(--leaf-dark);display:grid;place-items:center;font-weight:800;font-size:16px}.tc-subj{font-size:12.5px;font-weight:700;color:var(--leaf-dark);margin-bottom:2px}.tc-card h3{font-size:17px;margin:0;color:var(--navy)}.tc-card p{font-size:14px;line-height:1.65;color:var(--slate);margin:0}.tc-tags{display:flex;flex-wrap:wrap;gap:6px;margin:auto 0 0;padding:0}.tc-tags li{list-style:none;font-size:12px;padding:4px 10px;border-radius:999px;background:var(--cream,#f7f5f0);color:var(--navy)}.tc-more-wrap{text-align:center;margin-top:28px}.tc-more{font:inherit;font-weight:700;font-size:14.5px;padding:15px 30px;border-radius:999px;background:var(--leaf-dark);color:#fff;border:none;cursor:pointer}.tc-more[hidden]{display:none}</style>
 </head>
 <body>
 
@@ -44,13 +45,13 @@
   <div class="wrap nav">
     <a class="logo" href="/"><span class="logo-mark">한</span>한글완전정복</a>
     <nav class="nav-links">
+      <a href="/">홈</a>
+      <a href="/teachers.html">선생님 찾기</a>
+      <a href="/#ages">나이별 수업</a>
       <a href="/curriculum.html">교육과정</a>
-      <a href="/schools.html">학교별 과외</a>
-      <a href="/teachers.html" class="current">선생님 소개</a>
-      <a href="/process.html">진행 절차</a>
-      <a href="/news.html">뉴스</a>
-      <a href="/faq.html">FAQ</a>
+      <a href="/schools.html">우리 학교</a>
       <a href="/areas/">지역별 과외</a>
+      <a href="/faq.html">자주 묻는 질문</a>
     </nav>
     <div class="nav-right">
       <a class="nav-cta" href="/#apply">무료 진단 신청</a>
@@ -60,12 +61,14 @@
     </div>
   </div>
   <nav class="mobile-nav" id="mobileNav">
+    <a href="/teachers.html">선생님 찾기</a>
+    <a href="/#ages">나이별 수업</a>
     <a href="/curriculum.html">교육과정</a>
-    <a href="/teachers.html">선생님 소개</a>
+    <a href="/schools.html">우리 학교</a>
+    <a href="/areas/">지역별 과외</a>
+    <a href="/faq.html">자주 묻는 질문</a>
     <a href="/process.html">진행 절차</a>
-    <a href="/news.html">뉴스</a>
-      <a href="/faq.html">FAQ</a>
-      <a href="/areas/">지역별 과외</a>
+    <a href="/news.html">교육 소식</a>
   </nav>
 </header>
 
@@ -109,6 +112,52 @@
       <div class="review-card"><h3 style="margin-bottom:8px;">초등국어 전담</h3><p>학교 진도와 수행평가 일정에 맞춰 어휘력·독해력을 함께 관리합니다.</p></div>
       <div class="review-card"><h3 style="margin-bottom:8px;">초등수학·영어 전담</h3><p>연산 자동화와 파닉스 등 기초를 다지며, 아이 속도에 맞춰 진도를 조정합니다.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="teacher-list">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow-line">OUR TEACHERS</div>
+      <h2>한글완전정복 선생님을 직접 골라보세요</h2>
+      <p>과목과 학년을 고르면 맞는 선생님만 볼 수 있습니다. 카드를 누르면 바로 상담으로 이어집니다.</p>
+    </div>
+<!--선생님카드-->
+<div class="tc-wrap" id="tc" data-tpl="rc" data-kakao="https://open.kakao.com/o/svHm7W8b" data-per="24">
+  <div class="tc-bar"><span class="tc-lab">과목</span><button type="button" class="tc-f on" data-f="k" data-v="전체">전체</button><button type="button" class="tc-f" data-f="k" data-v="국어">국어</button><button type="button" class="tc-f" data-f="k" data-v="영어">영어</button><button type="button" class="tc-f" data-f="k" data-v="수학">수학</button></div>
+  <div class="tc-bar"><span class="tc-lab">학년</span><button type="button" class="tc-f on" data-f="g" data-v="전체">전체</button><button type="button" class="tc-f" data-f="g" data-v="유">유아</button><button type="button" class="tc-f" data-f="g" data-v="초">초등</button></div>
+  <p class="tc-count" id="tc-count">함께하는 선생님 742명</p>
+  <div class="review-grid" id="tc-grid">
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">수</span><div><div class="tc-subj">수학 첫걸음부터 즐겁게</div><h3>박O종 선생님</h3></div></div><p>한글완전정복 수학 선생님으로, 초등 아이를 1:1로 지도합니다. 연세대학교 경영학과를 졸업한 수학 화상수업 전문 코치로, 대학 시절부터 국어·영어·수학 과외를 꾸준히 진행해 왔습니다. 중·고등 국영수 내신과 수능 대비를 전문으로 하며 상·중·하위권 각각에 맞춘 1:1 맞춤 수업을 진행합니다. 창원남고와 창원 남산고, 신월고, 사파중 등에서 지도하며 다수의 성적 향상 지도 경험을 쌓았습니다. 학생 이해 중심의 쉽고 재미있는 설명과 꼼꼼한 진행, 긍정적인 동기부여로 신뢰를 드립니다.</p><ul class="tc-tags"><li>초등</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">영</span><div><div class="tc-subj">영어·수학 · 초등 1:1</div><h3>박O애 선생님</h3></div></div><p>한글완전정복에서 초등 영어·수학 수업을 맡고 있습니다. 대구 북구 칠성동·침산동 일대에서 중·고등 영어를 지도하는 방문·화상 수업 코치입니다. 내신과 모의고사를 모두 반영한 연간 학습 계획을 제공하고, 코칭 질문을 통해 소통하는 수업을 진행합니다. MBTI 전문 강사 경력과 청소년 학습 코칭 자격증을 바탕으로 학생 성향에 맞는 목표 설정과 학습 플래너 관리를 지원합니다.</p><ul class="tc-tags"><li>초등</li><li>영어</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">수</span><div><div class="tc-subj">수학 · 초등 1:1</div><h3>이O정 선생님</h3></div></div><p>한글완전정복에서 초등 수학 수업을 맡고 있습니다. 이공계열을 졸업하고 초·중등과 고등 입시 수학·과학을 지도해 온 화상수업 코치입니다. 기본 개념부터 확실하게 잡는 원리 학습으로, 하위권은 쉽게 상위권은 심도 있게 학생 성향에 맞춰 지도하며 성적 향상 지도 경험이 풍부합니다. 매 수업 후 리포트 발송과 카톡방 숙제·질문 관리, 내신 기출 분석 자료 제공으로 학생 참여형 수업을 진행합니다.</p><ul class="tc-tags"><li>초등</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">수</span><div><div class="tc-subj">수학 첫걸음부터 즐겁게</div><h3>윤O웅 선생님</h3></div></div><p>한글완전정복 수학 선생님으로, 초등 아이를 1:1로 지도합니다. 서강대학교에서 경제학 학사·석사·박사 과정을 밟은 수학 전문 화상수업 코치입니다. 중등부터 고3까지 중·상위권 수학 과외 경험을 다수 보유해, 개념부터 쉽게 이해할 수 있도록 도와줍니다. 따뜻하고 편안한 분위기 속에서 학생이 문제 풀이에 흥미를 느끼고 심화 과정까지 스스로 나아갈 수 있도록 지도합니다.</p><ul class="tc-tags"><li>초등</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">국</span><div><div class="tc-subj">국어·영어·수학 첫걸음부터 즐겁게</div><h3>성O은 선생님</h3></div></div><p>한글완전정복 국어·영어·수학 선생님으로, 초등 아이를 1:1로 지도합니다. GnB학원과 삼성영어학원에서 유아·초등 영어를 지도한 초등 전문 화상수업 코치입니다. 유치원·초등 저학년 시기에 놀이로 다가가 평생 가는 언어 기초를 잡아주며, 그림책과 말놀이로 국어 어휘력과 표현력을 키웁니다. 파닉스와 노래·율동·게임으로 영어에 대한 자신감을 심어주는 즐거운 화상 과외를 제공합니다.</p><ul class="tc-tags"><li>초등</li><li>국어</li><li>영어</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">국</span><div><div class="tc-subj">국어·영어·수학 첫걸음부터 즐겁게</div><h3>이O숙 선생님</h3></div></div><p>한글완전정복 국어·영어·수학 선생님으로, 초등 아이를 1:1로 지도합니다. 영어교육학과를 졸업하고 중등교사 자격증 2급을 보유한 화상 전문 영어 코치로, 유아·초등 영어를 전문으로 지도합니다. 파닉스부터 리딩·리스닝·스피킹·라이팅 4개 영역을 체계적으로 아이 눈높이에 맞춰 가르치며, 국어·한글 수업도 가능합니다. 밝고 즐거운 분위기와 부드러운 카리스마로 아이와 소통하며, 학부모·학생의 신뢰를 우선으로 하는 코치입니다.</p><ul class="tc-tags"><li>초등</li><li>국어</li><li>영어</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">수</span><div><div class="tc-subj">수학 · 초등 1:1</div><h3>이O희 선생님</h3></div></div><p>한글완전정복에서 초등 수학 수업을 맡고 있습니다. 전주대학교 수학교육과를 졸업하고 정교사 2급 자격을 보유한 20대 여자 코치입니다. 학원과 과외 경력을 바탕으로 초·중·고 수학과 검정고시까지 화상수업으로 지도합니다. 수학교육 전공을 살린 정확하고 쉬운 개념 설명과 꼼꼼한 학습 관리, 학생과의 라포 형성으로 자기주도학습 동기를 세심하게 부여합니다.</p><ul class="tc-tags"><li>초등</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">수</span><div><div class="tc-subj">수학 · 초등 1:1</div><h3>홍O현 선생님</h3></div></div><p>한글완전정복에서 초등 수학 수업을 맡고 있습니다. 목동 학원가에서 10년 이상 강의한 경력의 화상 수학 과외 코치입니다. 한신대 수학과를 전공했으며 고등 수학(고1~고3)을 전문으로 지도합니다. 학생이 내용을 이해할 때까지 함께 호흡하는 따뜻하고 꼼꼼한 수업이 강점입니다. 시작한 학생은 입시까지 책임지는 자세로 이끌어 드립니다.</p><ul class="tc-tags"><li>초등</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">국</span><div><div class="tc-subj">국어·영어·수학 첫걸음부터 즐겁게</div><h3>이O영 선생님</h3></div></div><p>한글완전정복 국어·영어·수학 선생님으로, 초등 아이를 1:1로 지도합니다. 대구 수성구 범어동·만촌동·시지동 일대에서 방문수업을 진행하는 이O영 코치입니다. 2006년부터 지금까지 이어 온 다년간의 지도 경력을 바탕으로 초등 전과목은 물론 영어 과외, 논술, 한국사, 코딩·파이썬(AICE 자격)까지 폭넓게 지도합니다. 체계적이고 창의적인 교수법으로 학생의 흥미를 이끌어내며 자기주도 학습 습관을 키워 줍니다.</p><ul class="tc-tags"><li>초등</li><li>국어</li><li>영어</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">영</span><div><div class="tc-subj">영어 · 초등 1:1</div><h3>이O화 선생님</h3></div></div><p>한글완전정복에서 초등 영어 수업을 맡고 있습니다. 한국외국어대학교 마인어통번역학과를 졸업한 영어 전문 코치입니다. 초등부터 중등, 검정고시까지 학생 수준에 맞춘 맞춤형 영어 화상수업을 진행합니다. 기초부터 문법·독해까지 꼼꼼히 지도하며, 이해 중심 수업으로 영어 자신감을 길러 줍니다.</p><ul class="tc-tags"><li>초등</li><li>영어</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">수</span><div><div class="tc-subj">수학 · 초등 1:1</div><h3>조O진 선생님</h3></div></div><p>한글완전정복에서 초등 수학 수업을 맡고 있습니다. 화상수업으로 초·중·고 수학을 지도하는 20대 여자 코치입니다. 상상코칭 과외 4년차로 AI수학과 교과수행평가 관리가 가능하며 공부9도 프로 과정을 수료했습니다. 코칭에 티칭을 더한 수업과 학생 수준·성향 맞춤 관리로 기초부터 응용까지 단계적으로 이끕니다.</p><ul class="tc-tags"><li>초등</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">국</span><div><div class="tc-subj">국어·영어·수학 첫걸음부터 즐겁게</div><h3>김O용 선생님</h3></div></div><p>한글완전정복 국어·영어·수학 선생님으로, 초등 아이를 1:1로 지도합니다. 고려대학교 간호학과를 졸업한 국어·수학·과학탐구 전문 코치로, TLC 3급 청소년 코칭 자격을 갖추었습니다. 학생 수준별 맞춤 교재와 취약 단원 분석을 통해 중하위권 학생의 눈높이에 맞춘 화상수업을 진행합니다. 주간 플래너로 학습 습관을 관리하며 중·고등은 물론 검정고시까지 폭넓게 지도하는 과외를 제공합니다.</p><ul class="tc-tags"><li>초등</li><li>국어</li><li>영어</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">수</span><div><div class="tc-subj">수학 첫걸음부터 즐겁게</div><h3>김O건 선생님</h3></div></div><p>한글완전정복 수학 선생님으로, 초등 아이를 1:1로 지도합니다. 경상북도 구미시 봉곡동·도량동에서 방문·화상 수업을 진행하는 수학·코딩 코치입니다. 학원 강사 5년과 회사 실무 10년의 경력을 바탕으로 수학 하위권 학생을 전문으로 지도하며 성적 향상 지도 경험이 풍부합니다. 내신 대비와 기초 학습을 병행하고 학생 성향에 맞는 학습법을 찾아 주며, AI 수학 코칭과 코딩 수업도 함께 진행합니다.</p><ul class="tc-tags"><li>초등</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">수</span><div><div class="tc-subj">수학 · 초등 1:1</div><h3>서O혜 선생님</h3></div></div><p>한글완전정복에서 초등 수학 수업을 맡고 있습니다. 학점은행제로 4년제를 졸업하고 개인 공부방을 3년 6개월 운영한 수학 코치입니다. 경기도 고양시 일산서구 주엽동·일산동·대화동과 일산동구 장항동·마두동에서 방문수업을, 화상수업을 함께 진행합니다. 중하위권의 학습 결손과 기초 개념을 진단해 알맞은 교재로 진도를 관리하고, 오답 분석과 학습 습관 형성으로 성적 향상 지도 경험을 쌓았습니다.</p><ul class="tc-tags"><li>초등</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">영</span><div><div class="tc-subj">초등 영어 차근차근</div><h3>신O화 선생님</h3></div></div><p>초등 아이의 영어 첫걸음을 함께하는 선생님입니다. 미군부대 통역사와 영어강사 경력을 갖춘 영어 화상수업 코치입니다. 제대로 가르치기 어려운 파닉스부터 문법·말하기까지 체계적으로 지도하며, 복잡한 문법도 학생 눈높이에 맞춰 쉽고 명확하게 설명합니다. 학생이 가장 많이 말하는 수업으로 영어에 대한 자신감과 즐거움을 키워주는 화상 과외를 제공합니다.</p><ul class="tc-tags"><li>초등</li><li>영어</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">영</span><div><div class="tc-subj">영어 첫걸음부터 즐겁게</div><h3>정O영 선생님</h3></div></div><p>한글완전정복 영어 선생님으로, 초등 아이를 1:1로 지도합니다. 영어와 과학을 지도하는 화상수업 코치입니다. 캐나다와 샌프란시스코 어학연수 경험과 TOEIC 970점의 영어 실력을 갖추었습니다. 뿌리부터 튼튼한 기초를 쌓는 수업을 지향하며, 서술형 채점 기준에 맞는 답안을 작성할 수 있도록 세심한 피드백을 제공합니다.</p><ul class="tc-tags"><li>초등</li><li>영어</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">국</span><div><div class="tc-subj">국어·수학 첫걸음부터 즐겁게</div><h3>박O현 선생님</h3></div></div><p>한글완전정복 국어·수학 선생님으로, 초등 아이를 1:1로 지도합니다. 재능교육과 공부방·교습소에서 독서·논술을 5년간 지도한 화상수업 코치입니다. 초등 국어·논술·한자·한국사·수학을 지도하며, 글쓰기와 첨삭을 전문으로 아이 맞춤 수업을 진행합니다. TLC·플래닝코치, 인지학습지도사, 언어발달지도사 등 자격을 갖추고 느린 아이와 소극적인 아이의 자기표현까지 돕는 화상 국어·논술 과외를 진행합니다.</p><ul class="tc-tags"><li>초등</li><li>국어</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">수</span><div><div class="tc-subj">초등 수학 차근차근</div><h3>김O연 선생님</h3></div></div><p>초등 아이의 수학 첫걸음을 함께하는 선생님입니다. 이화여자대학교 대학원 통계학과에서 박사 과정을 마친 수학 코치로, 화상수업으로 중·고등 수학 과외를 진행합니다. 대학 4년 성적장학금을 받은 이과 수학 실력을 바탕으로 5년차 강사로 활동하며, 아이들의 눈높이에 맞춘 밝은 수업을 이끕니다. 끈기와 책임감으로 지도하고, 학부모 상담 공감 능력이 뛰어나 하위권 학생도 무한 반복 설명으로 이해를 돕습니다.</p><ul class="tc-tags"><li>초등</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">국</span><div><div class="tc-subj">초등 국어·영어·수학 차근차근</div><h3>이O혁 선생님</h3></div></div><p>초등 아이의 국어·영어·수학 첫걸음을 함께하는 선생님입니다. 국제통상학·국제경영학을 전공하고 학원에서 6년간 학생들을 지도해 온 이O혁 코치입니다. 국어·영어를 중심으로 초등부터 고등, 검정고시 전 과목까지 화상수업으로 폭넓게 지도하며, 수능 언어·영어 영역 1등급의 실력을 바탕으로 개념을 쉽게 풀어냅니다. 매 수업 후 리포트를 제공하고 학생 맞춤 과제로 자기주도 학습을 이끄는 화상 과외를 진행합니다.</p><ul class="tc-tags"><li>초등</li><li>국어</li><li>영어</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">수</span><div><div class="tc-subj">초등 수학 차근차근</div><h3>김O현 선생님</h3></div></div><p>초등 아이의 수학 첫걸음을 함께하는 선생님입니다. 부산 부산진구 연지동·초읍동과 동래구 사직동에서 초·중·고 수학 과외를 진행하는 방문·화상 수업 코치입니다. 수학 정교사 2급 교원자격증을 보유한 수학 전공자로, 방문 코칭 6년과 센터 수업 4년의 경력을 쌓아왔습니다. 확률과 통계까지 지도하며 하우코딩(자바스크립트) 수업도 함께 제공하고, 상세한 회차보고서와 꾸준한 학부모 상담으로 학습을 관리합니다.</p><ul class="tc-tags"><li>초등</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">수</span><div><div class="tc-subj">수학 첫걸음부터 즐겁게</div><h3>연O화 선생님</h3></div></div><p>한글완전정복 수학 선생님으로, 초등 아이를 1:1로 지도합니다. 경희대학교 생명공학·유전공학을 전공한 수학 전문 코치로, 화상수업으로 초·중·고 수학 과외를 진행합니다. 진도보다 이해 중심의 수업을 지향하며, 수학이 어려운 하위권 학생의 기초 개념을 확실히 다져주는 데 특화되어 있습니다. 학부모·학생과 함께하는 카톡방으로 소통하며 자기주도 학습 습관까지 코칭합니다.</p><ul class="tc-tags"><li>초등</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">국</span><div><div class="tc-subj">국어·영어·수학 · 초등 1:1</div><h3>양O선 선생님</h3></div></div><p>한글완전정복에서 초등 국어·영어·수학 수업을 맡고 있습니다. 20년 이상 학습코칭과 음악 지도 경력을 쌓은 화상수업 전문 코치입니다. 유아 한글부터 초등 전과목 학습코칭, 문학·비문학 독서논술, 역사논술, 한자까지 화상 과외로 폭넓게 지도합니다. KAC·청소년학습코칭 2급·진로진학상담사 자격을 바탕으로 학습 성향에 맞는 학습법과 체계적인 플래너 관리, 긍정적인 코칭 대화법으로 수업을 이끕니다.</p><ul class="tc-tags"><li>초등</li><li>국어</li><li>영어</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">국</span><div><div class="tc-subj">초등 국어·영어·수학 차근차근</div><h3>조O라 선생님</h3></div></div><p>초등 아이의 국어·영어·수학 첫걸음을 함께하는 선생님입니다. 서울여자대학교 원예생명조경학과를 졸업하고 수학학원 전임강사 10년, 개인과외 7년 경력을 쌓은 수학 전문 여자 코치입니다. 경기 일산 지역 중·고등학생을 다수 지도하며 성적 향상 지도 경험을 폭넓게 쌓아 왔습니다. AI수학 수업과 검정고시, 중·고등 내신·모의고사 대비를 전문으로 하며, 상·중·하위권 모두를 아우르는 1:1 맞춤 수업을 진행합니다.</p><ul class="tc-tags"><li>초등</li><li>국어</li><li>영어</li><li>수학</li></ul></a>
+<a class="review-card tc-card" href="https://open.kakao.com/o/svHm7W8b" data-chat><div class="tc-top"><span class="tc-badge">영</span><div><div class="tc-subj">영어·수학 · 초등 1:1</div><h3>김O연 선생님</h3></div></div><p>한글완전정복에서 초등 영어·수학 수업을 맡고 있습니다. 생명과학을 전공하고 서울대학교에서 박사 학위를 받은 영어·수학 코치로, 10년 이상의 과외 경력과 특목고 특강 경력을 갖추고 있습니다. 중학 수학과 고등 수학의 연결을 체계적으로 정리해 고등 수학이 두려운 학생을 돕는 화상수업을 진행합니다. 매 수업 후 학부모께 진도와 이해도를 보고하고 시험기간 맞춤 관리를 제공합니다.</p><ul class="tc-tags"><li>초등</li><li>영어</li><li>수학</li></ul></a>
+  </div>
+  <p class="tc-more-wrap"><button type="button" class="tc-more" id="tc-more">선생님 더 보기</button></p>
+</div>
+<script src="/assets/teachers-data.js?v=20261221a" defer></script>
+<script src="/assets/teachers.js?v=20261221a" defer></script>
+<!--/선생님카드-->
   </div>
 </section>
 
